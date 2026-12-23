@@ -14,6 +14,7 @@ Please note that this project is released with a [Contributor Code of Conduct](C
 - Check the [existing issues](https://github.com/resend/resend-wordpress/issues)
 - Check your WordPress error logs (`wp-content/debug.log`)
 - Test with all other plugins deactivated
+- Test the latest version of the plugin
 
 ### Submitting a Bug Report
 
@@ -72,6 +73,8 @@ Any other context.
 
 ### Before Starting
 
+Bug fixes need an issue. For a feature, describe your use case in an issue and wait until we agree on it before you write code. Keep the change to one problem.
+
 1. Fork the repository
 2. Create a new branch: `git checkout -b my-feature`
 3. Install dependencies: `composer install`
@@ -128,8 +131,16 @@ Fixes #123
 
 1. Push to your fork
 2. Submit a pull request to the main branch
-3. Link any related issues
-4. Describe what your PR does
+3. Link the issue
+4. Say in your own words what the change is for and what it does
+
+## AI-assisted contributions
+
+You're welcome to use AI tools to explore the codebase, draft changes, and write tests. You are still responsible for everything you submit.
+
+- Don't mass-submit low-quality pull requests. We treat that as spam and may close them and block the account.
+
+Coding agents should read rules from [AGENTS.md](https://github.com/resend/resend-wordpress/blob/main/AGENTS.md).
 
 ## Development Setup
 
