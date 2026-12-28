@@ -1,3 +1,5 @@
+<!-- Read our contributing guide first: https://github.com/resend/resend-wordpress/blob/main/CONTRIBUTING.md -->
+
 ## Description
 Please include a summary of the changes and related context. Include any relevant motivation and context.
 
@@ -28,6 +30,7 @@ Please describe the tests that you ran to verify your changes. Provide instructi
 - [ ] All other email plugins were deactivated during testing
 
 ## Related Issues
+<!-- Bug fixes need an issue, and features need an issue where a maintainer agreed to them. -->
 Closes #(issue number)
 
 ## Screenshots (if applicable)
