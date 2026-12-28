@@ -5,7 +5,7 @@ Tags: email, transactional email, smtp, mail, resend
 Tested up to: 7.0
 Requires at least: 5.9
 Requires PHP: 7.2
-Stable tag: 1.0.1
+Stable tag: 1.1.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
