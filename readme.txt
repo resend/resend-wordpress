@@ -5,7 +5,7 @@ Tags: email, transactional email, smtp, mail, resend
 Tested up to: 7.0
 Requires at least: 5.9
 Requires PHP: 7.2
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -125,6 +125,7 @@ Yes! You can set a custom sender email and name in the plugin settings page.
 
 = 1.1.0 =
 * Plugin data is now removed on uninstall
+* Fixed `wp_mail` function to preserve `Reply-To`, `Cc`, `Bcc` and custom headers
 
 = 1.0.0 =
 * Initial release
